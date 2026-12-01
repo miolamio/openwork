@@ -32,7 +32,7 @@ A change is done when it is proven on the real product, not when it compiles
 (`verify-openwork`, `write-a-spec`, `run-tests`). Check UI headless:
 `pnpm world up dev-app-web --detach -- --browser`, then `drive-desktop-cdp`.
 Open a desktop window only when the user asks or the change needs the desktop
-shell, and prefer `--daytona`.
+shell, and prefer `--place daytona`.
 
 ## Keep this file small
 
