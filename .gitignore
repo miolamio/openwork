@@ -89,3 +89,6 @@ evals/results/
 # API contracts are generated from source for builds and CI.
 /packages/docs/openapi.json
 /packages/sdk/src/gen/
+
+# Local working files (handoffs, notes, scratch output)
+.dev/
